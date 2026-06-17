@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 300ms ease-in-out;
+}
+
+/* Fondos disponibles: fondodefault, fondobueno, fondomalo */
+body.fondodefault {
+  background-color: #ff0066; /* fallback color */
+  background-image: url('fondodefault.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+body.fondobueno {
+  background-color: #2ecc71; /* fallback color */
+  background-image: url('fondobueno.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+body.fondomalo {
+  background-color: #4b6cb7; /* fallback color */
+  background-image: url('fondomalo.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.tarjeta {
+  background-color: #ff92d0;
+  border: 1px solid #bc1970;
+  border-radius: 16px;
+  padding: 40px;
+  width: 380px;
+  text-align: center;
+}
+
+h1 {
+  color: #b40154;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  color: #000000;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ff79c5;
+  background-color: #ff38bd;
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ed3a8e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d928a7;
+}
+
+#resultado {
+  margin-top: 24px;
+  font-size: 22px;
+  color: #000000;
+}
